@@ -12,9 +12,9 @@ Write methods to input and display employee/manager details.
 import java.util.Scanner;
 
 public class Employee {
-    String name;
+    String  name;
     int id;
-    double salary;
+    double  salary;
 
     public void inputDetails() {
         Scanner s = new Scanner(System.in);
